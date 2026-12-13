@@ -40,7 +40,7 @@ jobs:
           CDK_DISABLE_VERSION_CHECK: "1"
 
   ios-test:
-    runs-on: macos-latest
+    runs-on: macos-27 # Xcode 27 images; macos-26 tops out at Xcode 26.6
     timeout-minutes: 30
     defaults:
       run:
